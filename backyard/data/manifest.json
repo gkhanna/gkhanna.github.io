@@ -1,7 +1,71 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-28T21:00:06.319267+00:00",
+  "lastUpdated": "2026-11-28T21:20:08.556728+00:00",
   "images": [
+    {
+      "timestamp": "2026-11-28T21:20:08.477758+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 4 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261128-212008-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261128-212008-thumb.jpg",
+      "metrics": {
+        "score": 1.9006075859069824,
+        "changed_fraction": 0.0,
+        "brightness_delta": -1.6948776245117188,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 4,
+          "distances": [
+            0.0,
+            0.29966066126862934,
+            0.4760086232503862,
+            0.0,
+            0.3173488844052785,
+            0.35717804477909,
+            0.0,
+            0.0,
+            0.2539594597659721
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-28T21:20:05.578238+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261128-212005-full.jpg",
+      "thumb": "./images/tapo-camera-20261128-212005-thumb.jpg",
+      "metrics": {
+        "score": 16.61067771911621,
+        "changed_fraction": 0.10026041666666667,
+        "brightness_delta": 12.604598999023438,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.0,
+            1.0,
+            0.9993130092203182,
+            0.0,
+            0.0,
+            0.18273743434999273,
+            0.04018437531259324,
+            0.10467843631335078,
+            0.08081209007712989
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-11-28T21:00:06.189759+00:00",
       "camera": "tapo",
