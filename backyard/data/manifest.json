@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-29T13:20:07.271230+00:00",
+  "lastUpdated": "2026-11-29T14:00:09.041462+00:00",
   "images": [
+    {
+      "timestamp": "2026-11-29T14:00:08.902591+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 3 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261129-140008-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261129-140008-thumb.jpg",
+      "metrics": {
+        "score": 36.54513931274414,
+        "changed_fraction": 0.2495659722222222,
+        "brightness_delta": -12.642356872558594,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 3,
+          "distances": [
+            0.4492337436999672,
+            0.0766867115777682,
+            0.020593837764882123,
+            0.0,
+            0.533555612934115,
+            0.41292704317218193,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-11-29T13:20:06.973188+00:00",
       "camera": "tapo-c184",
@@ -21148,206 +21180,6 @@
             0.0,
             0.0,
             0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-10-30T13:50:04.333682+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "subject",
-      "reason": "subject detected: 1 car, 1 person; strongest car at 73% confidence",
-      "description": "Tapo C200 saved this frame. I see a small person in the upper center of the frame (72% confidence). I see a small car in the upper center of the frame (73% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261030-135004-full.jpg",
-      "thumb": "./images/tapo-camera-20261030-135004-thumb.jpg",
-      "metrics": {
-        "score": 12.75086784362793,
-        "changed_fraction": 0.020833333333333332,
-        "brightness_delta": 6.103302001953125,
-        "detections": [
-          {
-            "label": "car",
-            "group": "vehicle",
-            "confidence": 0.7349056005477905,
-            "box": [
-              1088.6,
-              174.3,
-              1140.4,
-              220.1
-            ],
-            "area_fraction": 0.0011450348941616539,
-            "region": "upper center"
-          },
-          {
-            "label": "person",
-            "group": "person",
-            "confidence": 0.7239781022071838,
-            "box": [
-              688.6,
-              243.2,
-              722.8,
-              346.8
-            ],
-            "area_fraction": 0.00170962530295886,
-            "region": "upper center"
-          }
-        ],
-        "ptz_centering": {
-          "attempted": true,
-          "used_retake": false,
-          "returned": true,
-          "start_status": null,
-          "end_status": null,
-          "moves": [],
-          "initial_offset": 0.3174074074074074,
-          "final_offset": 0.3174074074074074,
-          "error": "CalledProcessError(2, ['/home/ubuntu/.openclaw/workspace/.venvs/backyard-camera/bin/python', '/home/ubuntu/.openclaw/workspace/skills/tapo-c200-local-camera/scripts/tapo_c200.py', '--creds', '/home/ubuntu/.openclaw/credentials/tapo-c200.json', 'move', '--pan', '0.0000', '--tilt', '0.4000', '--seconds', '0.508'])",
-          "detections": [
-            {
-              "label": "car",
-              "group": "vehicle",
-              "confidence": 0.7349056005477905,
-              "box": [
-                1088.6,
-                174.3,
-                1140.4,
-                220.1
-              ],
-              "area_fraction": 0.0011450348941616539,
-              "region": "upper center"
-            },
-            {
-              "label": "person",
-              "group": "person",
-              "confidence": 0.7239781022071838,
-              "box": [
-                688.6,
-                243.2,
-                722.8,
-                346.8
-              ],
-              "area_fraction": 0.00170962530295886,
-              "region": "upper center"
-            }
-          ]
-        },
-        "hue_change": {
-          "major": false,
-          "changed_regions": 0,
-          "distances": [
-            0.2242724920234953,
-            0.2772126010072639,
-            0.09931805893676263,
-            0.0,
-            0.0,
-            0.20323778191284422,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-10-30T13:30:09.021304+00:00",
-      "camera": "tapo-c184",
-      "camera_label": "Tapo C184",
-      "type": "sky",
-      "reason": "interesting sky colors: saturation 0.20, warm 52.8%, blue 0.3%",
-      "description": "Tapo C184 saved this frame. I noticed unusually rich color in the upper part of the frame, with saturation around 0.20. There is a warm sunset-like tint across the sky or treetops. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-c184-camera-20261030-133009-full.jpg",
-      "thumb": "./images/tapo-c184-camera-20261030-133009-thumb.jpg",
-      "metrics": {
-        "score": 21.62456512451172,
-        "changed_fraction": 0.0646701388888889,
-        "brightness_delta": -9.004768371582031,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": false,
-          "changed_regions": 0,
-          "distances": [
-            0.07509530284490196,
-            0.1472897405369965,
-            0.12696205420268472,
-            0.03410340318407934,
-            0.18935639834898385,
-            0.09431623923070273,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-10-30T13:30:04.004223+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "subject",
-      "reason": "subject detected: 1 truck; strongest truck at 67% confidence",
-      "description": "Tapo C200 saved this frame. I see a small truck in the upper left of the frame (67% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261030-133004-full.jpg",
-      "thumb": "./images/tapo-camera-20261030-133004-thumb.jpg",
-      "metrics": {
-        "score": 41.49522399902344,
-        "changed_fraction": 0.4153645833333333,
-        "brightness_delta": 5.506507873535156,
-        "detections": [
-          {
-            "label": "truck",
-            "group": "vehicle",
-            "confidence": 0.6676072478294373,
-            "box": [
-              445.4,
-              238.4,
-              721.3,
-              372.9
-            ],
-            "area_fraction": 0.01788656867423722,
-            "region": "upper left"
-          }
-        ],
-        "ptz_centering": {
-          "attempted": true,
-          "used_retake": false,
-          "returned": true,
-          "start_status": null,
-          "end_status": null,
-          "moves": [],
-          "initial_offset": 0.21699074074074076,
-          "final_offset": 0.21699074074074076,
-          "error": "CalledProcessError(2, ['/home/ubuntu/.openclaw/workspace/.venvs/backyard-camera/bin/python', '/home/ubuntu/.openclaw/workspace/skills/tapo-c200-local-camera/scripts/tapo_c200.py', '--creds', '/home/ubuntu/.openclaw/credentials/tapo-c200.json', 'move', '--pan', '0.4000', '--tilt', '0.4000', '--seconds', '0.347'])",
-          "detections": [
-            {
-              "label": "truck",
-              "group": "vehicle",
-              "confidence": 0.6676072478294373,
-              "box": [
-                445.4,
-                238.4,
-                721.3,
-                372.9
-              ],
-              "area_fraction": 0.01788656867423722,
-              "region": "upper left"
-            }
-          ]
-        },
-        "hue_change": {
-          "major": false,
-          "changed_regions": 1,
-          "distances": [
-            0.18955764665583807,
-            0.30156638659548596,
-            0.06690517369968661,
-            0.0,
-            0.269763648722021,
-            0.12314969383650384,
-            0.0,
-            0.0,
-            0.1883845590804406
           ]
         }
       }
