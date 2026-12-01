@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-01T15:00:08.299437+00:00",
+  "lastUpdated": "2026-12-01T16:20:07.608291+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-01T16:20:07.488655+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261201-162007-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261201-162007-thumb.jpg",
+      "metrics": {
+        "score": 14.34852409362793,
+        "changed_fraction": 0.12890625,
+        "brightness_delta": -1.73046875,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.05161279631429067,
+            0.4282866721029266,
+            0.2119193309813489,
+            0.027002798678018317,
+            0.0,
+            0.2200845746964712,
+            0.0429145368403763,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-01T15:00:08.202130+00:00",
       "camera": "tapo-c184",
@@ -19677,38 +19709,6 @@
             0.2897409674127827,
             0.28095468228053194,
             0.07858701247576233
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-01T15:30:04.114880+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "sky",
-      "reason": "interesting sky colors: saturation 0.20, warm 45.7%, blue 22.8%",
-      "description": "Tapo C200 saved this frame. I noticed unusually rich color in the upper part of the frame, with saturation around 0.20. There is a warm sunset-like tint across the sky or treetops. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261101-153004-full.jpg",
-      "thumb": "./images/tapo-camera-20261101-153004-thumb.jpg",
-      "metrics": {
-        "score": 5.985677242279053,
-        "changed_fraction": 0.032552083333333336,
-        "brightness_delta": -0.036895751953125,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": false,
-          "changed_regions": 1,
-          "distances": [
-            0.12564464814368037,
-            0.21344743501417165,
-            0.0428354573854722,
-            0.09352959699561628,
-            0.08678764492978602,
-            0.07446808510638295,
-            0.0,
-            0.11728631949698695,
-            0.2849650205728682
           ]
         }
       }
