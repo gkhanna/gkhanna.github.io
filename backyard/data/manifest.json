@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-02T17:00:04.617778+00:00",
+  "lastUpdated": "2026-12-02T18:00:08.360595+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-02T18:00:08.237976+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 3 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261202-180008-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261202-180008-thumb.jpg",
+      "metrics": {
+        "score": 18.640625,
+        "changed_fraction": 0.16493055555555555,
+        "brightness_delta": 1.7387161254882812,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 3,
+          "distances": [
+            0.5433674967238371,
+            0.34960281744222454,
+            0.08391662463638398,
+            0.0,
+            0.029786580724876572,
+            0.16299902278237105,
+            0.0,
+            0.9647295075042401,
+            0.22295550196221928
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-02T17:00:04.505364+00:00",
       "camera": "tapo",
@@ -19530,84 +19562,6 @@
             0.4114595431668603,
             0.4132013340901405,
             0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-02T17:40:06.776312+00:00",
-      "camera": "tapo-c184",
-      "camera_label": "Tapo C184",
-      "type": "sky",
-      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
-      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-c184-camera-20261102-174006-full.jpg",
-      "thumb": "./images/tapo-c184-camera-20261102-174006-thumb.jpg",
-      "metrics": {
-        "score": 19.22873306274414,
-        "changed_fraction": 0.1879340277777778,
-        "brightness_delta": -2.3823776245117188,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 2,
-          "distances": [
-            0.0,
-            0.1062949073176714,
-            0.0,
-            0.0,
-            0.020750943072259963,
-            0.059975734941531134,
-            0.0,
-            1.0,
-            0.9999999999999999
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-02T17:10:04.337714+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "sky",
-      "reason": "major scene hue change: 4 of 9 sky/landscape regions changed color",
-      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261102-171004-full.jpg",
-      "thumb": "./images/tapo-camera-20261102-171004-thumb.jpg",
-      "metrics": {
-        "score": 7.11414909362793,
-        "changed_fraction": 0.026041666666666668,
-        "brightness_delta": 0.31987762451171875,
-        "detections": [
-          {
-            "label": "car",
-            "group": "vehicle",
-            "confidence": 0.8189334273338318,
-            "box": [
-              723.9,
-              816.0,
-              895.5,
-              961.9
-            ],
-            "area_fraction": 0.012070098412578873,
-            "region": "lower center"
-          }
-        ],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 4,
-          "distances": [
-            0.35166029747928934,
-            0.2145737859289674,
-            0.10329861810731455,
-            0.3632108043213641,
-            0.16023570006698812,
-            0.2107016079293649,
-            0.351406496907093,
-            0.6511824564148844,
-            0.19598884914553139
           ]
         }
       }
