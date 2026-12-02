@@ -1,7 +1,98 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-02T19:40:04.965462+00:00",
+  "lastUpdated": "2026-12-02T20:00:20.431113+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-02T20:00:20.303175+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "subject",
+      "reason": "subject detected: 1 car; strongest car at 78% confidence",
+      "description": "Tapo C200 saved this frame. I see a small car in the upper center of the frame (78% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261202-200020-full.jpg",
+      "thumb": "./images/tapo-camera-20261202-200020-thumb.jpg",
+      "metrics": {
+        "score": 10.569878578186035,
+        "changed_fraction": 0.03298611111111111,
+        "brightness_delta": 3.6063385009765625,
+        "detections": [
+          {
+            "label": "car",
+            "group": "vehicle",
+            "confidence": 0.7818187475204468,
+            "box": [
+              672.7,
+              297.9,
+              919.2,
+              395.2
+            ],
+            "area_fraction": 0.011564057124139961,
+            "region": "upper center"
+          }
+        ],
+        "ptz_centering": {
+          "attempted": true,
+          "used_retake": false,
+          "returned": true,
+          "start_status": [
+            -0.22867,
+            -1.0
+          ],
+          "end_status": [
+            -0.202028,
+            -0.999647
+          ],
+          "moves": [
+            {
+              "dx": -0.08544270833333328,
+              "dy": -0.17912037037037043,
+              "pan": 0.0,
+              "tilt": 0.4,
+              "seconds": 0.2865925925925927
+            },
+            {
+              "dx": 0.1391927083333333,
+              "dy": -0.23305555555555557,
+              "pan": -0.4,
+              "tilt": 0.4,
+              "seconds": 0.37288888888888894
+            }
+          ],
+          "initial_offset": 0.17912037037037043,
+          "final_offset": 0.23305555555555557,
+          "detections": [
+            {
+              "label": "car",
+              "group": "vehicle",
+              "confidence": 0.7282910346984863,
+              "box": [
+                1187.0,
+                251.0,
+                1267.5,
+                325.6
+              ],
+              "area_fraction": 0.0028934037149439167,
+              "region": "upper center"
+            }
+          ]
+        },
+        "hue_change": {
+          "major": false,
+          "changed_regions": 1,
+          "distances": [
+            0.11279395503932893,
+            0.46143520939985466,
+            0.052400057682070254,
+            0.12309056143919192,
+            0.06135910625661462,
+            0.02676873104667182,
+            0.1069098882091199,
+            0.004223510713946851,
+            0.058062511811579995
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-02T19:40:04.858663+00:00",
       "camera": "tapo",
@@ -19523,77 +19614,6 @@
             0.15073855367039063,
             0.03445808184465028,
             0.8045454545454547
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-02T20:00:04.874690+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "subject",
-      "reason": "subject detected: 1 person; strongest person at 66% confidence",
-      "description": "Tapo C200 saved this frame. I see a small person in the lower center of the frame (66% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261102-200004-full.jpg",
-      "thumb": "./images/tapo-camera-20261102-200004-thumb.jpg",
-      "metrics": {
-        "score": 8.11024284362793,
-        "changed_fraction": 0.037760416666666664,
-        "brightness_delta": -0.12760162353515625,
-        "detections": [
-          {
-            "label": "person",
-            "group": "person",
-            "confidence": 0.657122015953064,
-            "box": [
-              722.1,
-              988.9,
-              817.6,
-              1079.4
-            ],
-            "area_fraction": 0.004168183267475898,
-            "region": "lower center"
-          }
-        ],
-        "ptz_centering": {
-          "attempted": true,
-          "used_retake": false,
-          "returned": true,
-          "start_status": null,
-          "end_status": null,
-          "moves": [],
-          "initial_offset": 0.4575462962962964,
-          "final_offset": 0.4575462962962964,
-          "error": "CalledProcessError(2, ['/home/ubuntu/.openclaw/workspace/.venvs/backyard-camera/bin/python', '/home/ubuntu/.openclaw/workspace/skills/tapo-c200-local-camera/scripts/tapo_c200.py', '--creds', '/home/ubuntu/.openclaw/credentials/tapo-c200.json', 'move', '--pan', '0.0000', '--tilt', '-0.4000', '--seconds', '0.600'])",
-          "detections": [
-            {
-              "label": "person",
-              "group": "person",
-              "confidence": 0.657122015953064,
-              "box": [
-                722.1,
-                988.9,
-                817.6,
-                1079.4
-              ],
-              "area_fraction": 0.004168183267475898,
-              "region": "lower center"
-            }
-          ]
-        },
-        "hue_change": {
-          "major": false,
-          "changed_regions": 1,
-          "distances": [
-            0.1642854401702731,
-            0.0914046284027929,
-            0.09721529287311213,
-            0.09807613188733445,
-            0.04171114005276825,
-            0.04158003525381493,
-            0.07091629283350101,
-            0.017809196783951164,
-            0.7950451359937509
           ]
         }
       }
