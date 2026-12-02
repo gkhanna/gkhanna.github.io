@@ -1,7 +1,91 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-02T15:00:07.974676+00:00",
+  "lastUpdated": "2026-12-02T15:20:10.880149+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-02T15:20:10.764706+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "subject",
+      "reason": "subject detected: 1 car; strongest car at 66% confidence",
+      "description": "Tapo C200 saved this frame. I see a small car in the upper center of the frame (66% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261202-152010-full.jpg",
+      "thumb": "./images/tapo-camera-20261202-152010-thumb.jpg",
+      "metrics": {
+        "score": 24.13498306274414,
+        "changed_fraction": 0.24609375,
+        "brightness_delta": 6.3233489990234375,
+        "detections": [
+          {
+            "label": "car",
+            "group": "vehicle",
+            "confidence": 0.6575493812561035,
+            "box": [
+              1047.4,
+              161.2,
+              1133.0,
+              191.3
+            ],
+            "area_fraction": 0.0012440586815096644,
+            "region": "upper center"
+          }
+        ],
+        "ptz_centering": {
+          "attempted": true,
+          "used_retake": false,
+          "returned": true,
+          "start_status": [
+            -0.22867,
+            -1.0
+          ],
+          "end_status": [
+            -0.22867,
+            -1.0
+          ],
+          "moves": [
+            {
+              "dx": 0.06781250000000005,
+              "dy": -0.3368055555555556,
+              "pan": 0.0,
+              "tilt": 0.4,
+              "seconds": 0.538888888888889
+            }
+          ],
+          "initial_offset": 0.3368055555555556,
+          "final_offset": 0.3368055555555556,
+          "detections": [
+            {
+              "label": "car",
+              "group": "vehicle",
+              "confidence": 0.6575493812561035,
+              "box": [
+                1047.4,
+                161.2,
+                1133.0,
+                191.3
+              ],
+              "area_fraction": 0.0012440586815096644,
+              "region": "upper center"
+            }
+          ]
+        },
+        "hue_change": {
+          "major": false,
+          "changed_regions": 1,
+          "distances": [
+            0.24165059835984645,
+            0.21851032341587243,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.6572449009994447
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-02T15:00:07.875434+00:00",
       "camera": "tapo-c184",
@@ -19634,38 +19718,6 @@
             0.0,
             0.0,
             0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-02T15:20:04.222000+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "sky",
-      "reason": "interesting sky colors: saturation 0.15, warm 35.1%, blue 16.4%",
-      "description": "Tapo C200 saved this frame. I noticed unusually rich color in the upper part of the frame, with saturation around 0.15. There is a warm sunset-like tint across the sky or treetops. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261102-152004-full.jpg",
-      "thumb": "./images/tapo-camera-20261102-152004-thumb.jpg",
-      "metrics": {
-        "score": 11.757378578186035,
-        "changed_fraction": 0.09375,
-        "brightness_delta": -2.0394973754882812,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": false,
-          "changed_regions": 1,
-          "distances": [
-            0.1242072343679579,
-            0.3737062904284086,
-            0.07513124623185374,
-            0.07224301722709477,
-            0.14547995403523994,
-            0.12510987534097606,
-            0.0,
-            0.0,
-            0.25811464445840215
           ]
         }
       }
