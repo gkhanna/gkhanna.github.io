@@ -1,7 +1,137 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-02T12:20:04.549593+00:00",
+  "lastUpdated": "2026-12-02T13:40:25.963819+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-02T13:40:25.889861+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261202-134025-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261202-134025-thumb.jpg",
+      "metrics": {
+        "score": 19.95399284362793,
+        "changed_fraction": 0.09722222222222222,
+        "brightness_delta": -8.201385498046875,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.7573724551450043,
+            0.3833711215492721,
+            0.26520402815194155,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-02T13:40:23.224561+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "subject",
+      "reason": "subject detected: 1 car; strongest car at 74% confidence",
+      "description": "Tapo C200 saved this frame. I see a small car in the upper center of the frame (74% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261202-134023-full.jpg",
+      "thumb": "./images/tapo-camera-20261202-134023-thumb.jpg",
+      "metrics": {
+        "score": 8.50868034362793,
+        "changed_fraction": 0.013454861111111112,
+        "brightness_delta": 1.7369766235351562,
+        "detections": [
+          {
+            "label": "car",
+            "group": "vehicle",
+            "confidence": 0.7376877665519714,
+            "box": [
+              792.7,
+              154.1,
+              879.7,
+              192.0
+            ],
+            "area_fraction": 0.0015904467062985836,
+            "region": "upper center"
+          }
+        ],
+        "ptz_centering": {
+          "attempted": true,
+          "used_retake": true,
+          "returned": true,
+          "start_status": [
+            -0.22867,
+            -1.0
+          ],
+          "end_status": [
+            -0.22867,
+            -1.0
+          ],
+          "moves": [
+            {
+              "dx": -0.06447916666666664,
+              "dy": -0.3397685185185185,
+              "pan": 0.0,
+              "tilt": 0.4,
+              "seconds": 0.5436296296296297
+            },
+            {
+              "dx": -0.06343749999999998,
+              "dy": -0.30726851851851855,
+              "pan": 0.0,
+              "tilt": 0.4,
+              "seconds": 0.4916296296296297
+            },
+            {
+              "dx": -0.06354166666666666,
+              "dy": -0.16032407407407406,
+              "pan": 0.0,
+              "tilt": 0.4,
+              "seconds": 0.25651851851851853
+            }
+          ],
+          "initial_offset": 0.3397685185185185,
+          "final_offset": 0.07384259259259257,
+          "detections": [
+            {
+              "label": "car",
+              "group": "vehicle",
+              "confidence": 0.7465605735778809,
+              "box": [
+                798.0,
+                441.2,
+                882.8,
+                479.3
+              ],
+              "area_fraction": 0.0015578738259743356,
+              "region": "center"
+            }
+          ]
+        },
+        "hue_change": {
+          "major": false,
+          "changed_regions": 1,
+          "distances": [
+            0.0,
+            0.44799742881066157,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-02T12:20:04.432786+00:00",
       "camera": "tapo",
@@ -19408,172 +19538,6 @@
             1.0,
             1.0,
             1.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-02T13:30:07.432121+00:00",
-      "camera": "tapo-c184",
-      "camera_label": "Tapo C184",
-      "type": "sky",
-      "reason": "interesting sky colors: saturation 0.12, warm 29.6%, blue 0.8%",
-      "description": "Tapo C184 saved this frame. I noticed unusually rich color in the upper part of the frame, with saturation around 0.12. There is a warm sunset-like tint across the sky or treetops. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-c184-camera-20261102-133007-full.jpg",
-      "thumb": "./images/tapo-c184-camera-20261102-133007-thumb.jpg",
-      "metrics": {
-        "score": 15.65842056274414,
-        "changed_fraction": 0.07942708333333333,
-        "brightness_delta": -6.181854248046875,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": false,
-          "changed_regions": 1,
-          "distances": [
-            0.24904715569887098,
-            0.06583963735943553,
-            0.12942783506194253,
-            0.11750794240784634,
-            0.37697266124943646,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-02T13:20:12.688059+00:00",
-      "camera": "tapo-c184",
-      "camera_label": "Tapo C184",
-      "type": "sky",
-      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
-      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-c184-camera-20261102-132012-full.jpg",
-      "thumb": "./images/tapo-c184-camera-20261102-132012-thumb.jpg",
-      "metrics": {
-        "score": 14.289496421813965,
-        "changed_fraction": 0.0920138888888889,
-        "brightness_delta": -3.6549453735351562,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 2,
-          "distances": [
-            0.4565957791206447,
-            0.2894696082501841,
-            0.03678290858866476,
-            0.0,
-            0.0,
-            0.03581600118190682,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-02T13:20:04.427204+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "subject",
-      "reason": "subject detected: 1 car; strongest car at 73% confidence",
-      "description": "Tapo C200 saved this frame. I see a small car in the center of the frame (73% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261102-132004-full.jpg",
-      "thumb": "./images/tapo-camera-20261102-132004-thumb.jpg",
-      "metrics": {
-        "score": 19.6875,
-        "changed_fraction": 0.15538194444444445,
-        "brightness_delta": 1.8220443725585938,
-        "detections": [
-          {
-            "label": "car",
-            "group": "vehicle",
-            "confidence": 0.7271372079849243,
-            "box": [
-              730.5,
-              581.6,
-              817.5,
-              620.7
-            ],
-            "area_fraction": 0.0016404020474308507,
-            "region": "center"
-          }
-        ],
-        "ptz_centering": {
-          "attempted": false,
-          "used_retake": false,
-          "returned": false,
-          "start_status": null,
-          "end_status": null,
-          "moves": [],
-          "initial_offset": 0.09687499999999999,
-          "final_offset": 0.09687499999999999,
-          "detections": [
-            {
-              "label": "car",
-              "group": "vehicle",
-              "confidence": 0.7271372079849243,
-              "box": [
-                730.5,
-                581.6,
-                817.5,
-                620.7
-              ],
-              "area_fraction": 0.0016404020474308507,
-              "region": "center"
-            }
-          ]
-        },
-        "hue_change": {
-          "major": false,
-          "changed_regions": 1,
-          "distances": [
-            0.030634538428897996,
-            0.03489089231023962,
-            0.06532678677289688,
-            0.07082023232278745,
-            0.20153688452984495,
-            0.1068469075862705,
-            0.13505860732173114,
-            0.34708087028632495,
-            0.1934331580319188
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-02T13:10:05.544571+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "sky",
-      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
-      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261102-131005-full.jpg",
-      "thumb": "./images/tapo-camera-20261102-131005-thumb.jpg",
-      "metrics": {
-        "score": 8.61111068725586,
-        "changed_fraction": 0.05078125,
-        "brightness_delta": 3.8984375,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 2,
-          "distances": [
-            0.06929972716642854,
-            0.03548273322372485,
-            0.056062829613449425,
-            0.08325684018688748,
-            0.1495383860948905,
-            0.1880170954488916,
-            0.8986403414053807,
-            0.2709879604347726,
-            0.8045454545454547
           ]
         }
       }
