@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-03T14:40:10.371452+00:00",
+  "lastUpdated": "2026-12-03T15:00:09.306480+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-03T15:00:09.208700+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 3 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261203-150009-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261203-150009-thumb.jpg",
+      "metrics": {
+        "score": 17.54296875,
+        "changed_fraction": 0.12196180555555555,
+        "brightness_delta": -3.0924530029296875,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 3,
+          "distances": [
+            0.47028176938728733,
+            0.18722550763434279,
+            0.132424055664829,
+            0.07106924198110941,
+            0.02265489074080623,
+            0.15833682335687474,
+            0.03328046727265235,
+            0.9459935410421623,
+            0.8477366255144033
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-03T14:40:10.259469+00:00",
       "camera": "tapo-c184",
