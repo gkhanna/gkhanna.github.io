@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-05T00:40:07.289896+00:00",
+  "lastUpdated": "2026-12-05T13:00:07.051096+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-05T13:00:06.946251+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 3 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261205-130006-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261205-130006-thumb.jpg",
+      "metrics": {
+        "score": 3.9049479961395264,
+        "changed_fraction": 0.0,
+        "brightness_delta": 3.5733566284179688,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 3,
+          "distances": [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.43259389529227843,
+            0.0,
+            0.0,
+            0.39276307061230503
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-05T00:40:07.189233+00:00",
       "camera": "tapo-c184",
@@ -17854,211 +17886,6 @@
             0.0,
             0.0,
             0.1281575188261265
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-05T12:00:07.073857+00:00",
-      "camera": "tapo-c184",
-      "camera_label": "Tapo C184",
-      "type": "sky",
-      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
-      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-c184-camera-20261105-120007-full.jpg",
-      "thumb": "./images/tapo-c184-camera-20261105-120007-thumb.jpg",
-      "metrics": {
-        "score": 6.533420085906982,
-        "changed_fraction": 0.003472222222222222,
-        "brightness_delta": -6.521270751953125,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 2,
-          "distances": [
-            0.6981981738620333,
-            0.1040741709964716,
-            0.48897799281344284,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-05T11:40:04.746935+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "subject",
-      "reason": "subject detected: 1 person; strongest person at 68% confidence",
-      "description": "Tapo C200 saved this frame. I see a small person in the upper center of the frame (68% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261105-114004-full.jpg",
-      "thumb": "./images/tapo-camera-20261105-114004-thumb.jpg",
-      "metrics": {
-        "score": 3.8650174140930176,
-        "changed_fraction": 0.0,
-        "brightness_delta": 1.7278594970703125,
-        "detections": [
-          {
-            "label": "person",
-            "group": "person",
-            "confidence": 0.6811014413833618,
-            "box": [
-              1087.2,
-              97.3,
-              1129.7,
-              193.0
-            ],
-            "area_fraction": 0.0019604021903271334,
-            "region": "upper center"
-          }
-        ],
-        "ptz_centering": {
-          "attempted": true,
-          "used_retake": false,
-          "returned": true,
-          "start_status": null,
-          "end_status": null,
-          "moves": [],
-          "initial_offset": 0.36560185185185184,
-          "final_offset": 0.36560185185185184,
-          "error": "CalledProcessError(2, ['/home/ubuntu/.openclaw/workspace/.venvs/backyard-camera/bin/python', '/home/ubuntu/.openclaw/workspace/skills/tapo-c200-local-camera/scripts/tapo_c200.py', '--creds', '/home/ubuntu/.openclaw/credentials/tapo-c200.json', 'move', '--pan', '0.0000', '--tilt', '0.4000', '--seconds', '0.585'])",
-          "detections": [
-            {
-              "label": "person",
-              "group": "person",
-              "confidence": 0.6811014413833618,
-              "box": [
-                1087.2,
-                97.3,
-                1129.7,
-                193.0
-              ],
-              "area_fraction": 0.0019604021903271334,
-              "region": "upper center"
-            }
-          ]
-        },
-        "hue_change": {
-          "major": false,
-          "changed_regions": 0,
-          "distances": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-05T11:00:04.723115+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "subject",
-      "reason": "subject detected: 1 bear; strongest bear at 67% confidence",
-      "description": "Tapo C200 saved this frame. I see a small bear in the center of the frame (67% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261105-110004-full.jpg",
-      "thumb": "./images/tapo-camera-20261105-110004-thumb.jpg",
-      "metrics": {
-        "score": 27.05599021911621,
-        "changed_fraction": 0.3220486111111111,
-        "brightness_delta": -0.3155364990234375,
-        "detections": [
-          {
-            "label": "bear",
-            "group": "animal",
-            "confidence": 0.6688745021820068,
-            "box": [
-              675.6,
-              362.7,
-              784.2,
-              475.3
-            ],
-            "area_fraction": 0.005892014076881525,
-            "region": "center"
-          }
-        ],
-        "ptz_centering": {
-          "attempted": false,
-          "used_retake": false,
-          "returned": false,
-          "start_status": null,
-          "end_status": null,
-          "moves": [],
-          "initial_offset": 0.11984374999999997,
-          "final_offset": 0.11984374999999997,
-          "detections": [
-            {
-              "label": "bear",
-              "group": "animal",
-              "confidence": 0.6688745021820068,
-              "box": [
-                675.6,
-                362.7,
-                784.2,
-                475.3
-              ],
-              "area_fraction": 0.005892014076881525,
-              "region": "center"
-            }
-          ]
-        },
-        "hue_change": {
-          "major": true,
-          "changed_regions": 3,
-          "distances": [
-            1.0,
-            1.0,
-            0.46796731047463186,
-            0.0,
-            0.20151282165103035,
-            0.0,
-            0.0,
-            0.01095860263583967,
-            0.033703412174667366
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-05T06:10:04.668156+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "sky",
-      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
-      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261105-061004-full.jpg",
-      "thumb": "./images/tapo-camera-20261105-061004-thumb.jpg",
-      "metrics": {
-        "score": 27.43706512451172,
-        "changed_fraction": 0.2183159722222222,
-        "brightness_delta": 25.593318939208984,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 2,
-          "distances": [
-            0.8379060096606804,
-            0.8777504025221098,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
           ]
         }
       }
