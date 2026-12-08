@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-08T12:40:04.329590+00:00",
+  "lastUpdated": "2026-12-08T13:20:06.956108+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-08T13:20:06.851214+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "interesting sky colors: saturation 0.11, warm 26.2%, blue 1.6%",
+      "description": "Tapo C184 saved this frame. I noticed unusually rich color in the upper part of the frame, with saturation around 0.11. There is a warm sunset-like tint across the sky or treetops. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261208-132006-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261208-132006-thumb.jpg",
+      "metrics": {
+        "score": 13.796441078186035,
+        "changed_fraction": 0.08203125,
+        "brightness_delta": -1.4483566284179688,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": false,
+          "changed_regions": 0,
+          "distances": [
+            0.0,
+            0.2639270591147739,
+            0.22094577307805063,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-08T12:40:04.221388+00:00",
       "camera": "tapo",
@@ -18053,38 +18085,6 @@
             0.0,
             0.9930795847750865,
             0.5304417652298647,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-08T13:00:07.226676+00:00",
-      "camera": "tapo-c184",
-      "camera_label": "Tapo C184",
-      "type": "sky",
-      "reason": "interesting sky colors: saturation 0.14, warm 16.8%, blue 1.8%",
-      "description": "Tapo C184 saved this frame. I noticed unusually rich color in the upper part of the frame, with saturation around 0.14. There is a warm sunset-like tint across the sky or treetops. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-c184-camera-20261108-130007-full.jpg",
-      "thumb": "./images/tapo-c184-camera-20261108-130007-thumb.jpg",
-      "metrics": {
-        "score": 18.27039909362793,
-        "changed_fraction": 0.109375,
-        "brightness_delta": -4.008247375488281,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": false,
-          "changed_regions": 1,
-          "distances": [
-            0.8475131750387862,
-            0.15957233715650498,
-            0.05377674360166899,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
             0.0
           ]
         }
