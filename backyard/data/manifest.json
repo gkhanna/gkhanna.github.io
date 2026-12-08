@@ -1,7 +1,91 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-08T20:00:08.167644+00:00",
+  "lastUpdated": "2026-12-08T20:40:11.436963+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-08T20:40:11.325036+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "subject",
+      "reason": "subject detected: 1 car; strongest car at 73% confidence",
+      "description": "Tapo C200 saved this frame. I see a medium-sized car in the lower center of the frame (73% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261208-204011-full.jpg",
+      "thumb": "./images/tapo-camera-20261208-204011-thumb.jpg",
+      "metrics": {
+        "score": 7.32421875,
+        "changed_fraction": 0.028211805555555556,
+        "brightness_delta": 1.5776901245117188,
+        "detections": [
+          {
+            "label": "car",
+            "group": "vehicle",
+            "confidence": 0.7309631109237671,
+            "box": [
+              716.0,
+              945.1,
+              1114.6,
+              1077.9
+            ],
+            "area_fraction": 0.0255209520772203,
+            "region": "lower center"
+          }
+        ],
+        "ptz_centering": {
+          "attempted": true,
+          "used_retake": false,
+          "returned": true,
+          "start_status": [
+            -0.210211,
+            -0.983206
+          ],
+          "end_status": [
+            -0.210211,
+            -0.811857
+          ],
+          "moves": [
+            {
+              "dx": -0.02328125000000003,
+              "dy": 0.4365740740740741,
+              "pan": 0.0,
+              "tilt": -0.4,
+              "seconds": 0.6
+            }
+          ],
+          "initial_offset": 0.4365740740740741,
+          "final_offset": 0.4365740740740741,
+          "detections": [
+            {
+              "label": "car",
+              "group": "vehicle",
+              "confidence": 0.7309631109237671,
+              "box": [
+                716.0,
+                945.1,
+                1114.6,
+                1077.9
+              ],
+              "area_fraction": 0.0255209520772203,
+              "region": "lower center"
+            }
+          ]
+        },
+        "hue_change": {
+          "major": false,
+          "changed_regions": 0,
+          "distances": [
+            0.08048649059510758,
+            0.21422000922050893,
+            0.12585886169287955,
+            0.27879696163186507,
+            0.17082347107690232,
+            0.13830953627649642,
+            0.17379988320746165,
+            0.09511407921265963,
+            0.07350658826558575
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-08T20:00:08.094755+00:00",
       "camera": "tapo-c184",
@@ -18041,76 +18125,6 @@
             0.12663123965938067,
             0.09856330084974926,
             0.11780332011334119
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-08T20:40:05.644487+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "subject",
-      "reason": "subject detected: 1 car; strongest car at 69% confidence",
-      "description": "Tapo C200 saved this frame. I see a small car in the center of the frame (69% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261108-204005-full.jpg",
-      "thumb": "./images/tapo-camera-20261108-204005-thumb.jpg",
-      "metrics": {
-        "score": 7.410590171813965,
-        "changed_fraction": 0.030381944444444444,
-        "brightness_delta": -1.3619766235351562,
-        "detections": [
-          {
-            "label": "car",
-            "group": "vehicle",
-            "confidence": 0.6915373802185059,
-            "box": [
-              824.6,
-              568.4,
-              911.5,
-              619.2
-            ],
-            "area_fraction": 0.002128913926296971,
-            "region": "center"
-          }
-        ],
-        "ptz_centering": {
-          "attempted": false,
-          "used_retake": false,
-          "returned": false,
-          "start_status": null,
-          "end_status": null,
-          "moves": [],
-          "initial_offset": 0.049814814814814756,
-          "final_offset": 0.049814814814814756,
-          "detections": [
-            {
-              "label": "car",
-              "group": "vehicle",
-              "confidence": 0.6915373802185059,
-              "box": [
-                824.6,
-                568.4,
-                911.5,
-                619.2
-              ],
-              "area_fraction": 0.002128913926296971,
-              "region": "center"
-            }
-          ]
-        },
-        "hue_change": {
-          "major": true,
-          "changed_regions": 3,
-          "distances": [
-            0.10174194813555235,
-            0.1255795533099307,
-            0.2895799862376918,
-            0.5242722457373118,
-            0.2370615274756514,
-            0.8844858397740708,
-            0.11465417597140626,
-            0.09349209636741915,
-            0.0723493973423153
           ]
         }
       }
