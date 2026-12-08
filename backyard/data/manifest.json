@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-08T18:40:04.863799+00:00",
+  "lastUpdated": "2026-12-08T19:20:04.642822+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-08T19:20:04.538069+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261208-192004-full.jpg",
+      "thumb": "./images/tapo-camera-20261208-192004-thumb.jpg",
+      "metrics": {
+        "score": 12.81423568725586,
+        "changed_fraction": 0.06380208333333333,
+        "brightness_delta": -2.6944427490234375,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.5569008467870991,
+            0.17670214138663465,
+            0.16663470030399677,
+            0.15323387792763798,
+            0.12046416035957912,
+            0.855921139035906,
+            0.14485460008762127,
+            0.043884045153446925,
+            0.05961522931019842
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-08T18:40:04.771155+00:00",
       "camera": "tapo",
@@ -18046,70 +18078,6 @@
             0.0458558073860251,
             0.9333186285997878,
             0.9470158786715879,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-08T19:20:04.605309+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "sky",
-      "reason": "major scene hue change: 3 of 9 sky/landscape regions changed color",
-      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261108-192004-full.jpg",
-      "thumb": "./images/tapo-camera-20261108-192004-thumb.jpg",
-      "metrics": {
-        "score": 15.104166984558105,
-        "changed_fraction": 0.0915798611111111,
-        "brightness_delta": 6.674476623535156,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 3,
-          "distances": [
-            0.4240843852772682,
-            0.12002203479165266,
-            0.565354969419282,
-            0.1424751979998509,
-            0.05642496105784982,
-            0.058284967320161064,
-            0.18233100008744538,
-            0.608090024351645,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-08T19:00:05.373726+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "sky",
-      "reason": "major scene hue change: 4 of 9 sky/landscape regions changed color",
-      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261108-190005-full.jpg",
-      "thumb": "./images/tapo-camera-20261108-190005-thumb.jpg",
-      "metrics": {
-        "score": 20.5390625,
-        "changed_fraction": 0.1618923611111111,
-        "brightness_delta": -9.440101623535156,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 4,
-          "distances": [
-            0.5003762914612258,
-            0.03583741805507929,
-            0.5653549694192821,
-            0.08515587679187703,
-            0.29334067925449986,
-            0.0,
-            0.1344834835287771,
-            0.636193806057174,
             0.0
           ]
         }
