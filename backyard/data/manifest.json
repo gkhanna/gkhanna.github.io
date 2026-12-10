@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-10T16:40:07.303328+00:00",
+  "lastUpdated": "2026-12-10T18:20:04.954552+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-10T18:20:04.845900+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "sky",
+      "reason": "major scene hue change: 3 of 9 sky/landscape regions changed color",
+      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261210-182004-full.jpg",
+      "thumb": "./images/tapo-camera-20261210-182004-thumb.jpg",
+      "metrics": {
+        "score": 21.93576431274414,
+        "changed_fraction": 0.1714409722222222,
+        "brightness_delta": -8.459197998046875,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 3,
+          "distances": [
+            0.0,
+            0.15501709268512598,
+            0.28966303006660976,
+            0.5486064944100467,
+            0.0,
+            0.0,
+            0.8568750723452755,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-10T16:40:07.194821+00:00",
       "camera": "tapo-c184",
@@ -18106,38 +18138,6 @@
             0.0,
             0.0,
             0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-10T17:00:07.106352+00:00",
-      "camera": "tapo-c184",
-      "camera_label": "Tapo C184",
-      "type": "sky",
-      "reason": "major scene hue change: 3 of 9 sky/landscape regions changed color",
-      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-c184-camera-20261110-170007-full.jpg",
-      "thumb": "./images/tapo-c184-camera-20261110-170007-thumb.jpg",
-      "metrics": {
-        "score": 14.40060806274414,
-        "changed_fraction": 0.0685763888888889,
-        "brightness_delta": -0.6497344970703125,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 3,
-          "distances": [
-            0.0,
-            0.19743627892730473,
-            0.833769167627125,
-            0.9835390946502058,
-            0.2058823529411765,
-            0.10132773024969163,
-            1.0,
-            0.005412500728987932,
-            0.012753111256269874
           ]
         }
       }
