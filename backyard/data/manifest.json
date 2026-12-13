@@ -1,7 +1,71 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-13T16:00:04.842086+00:00",
+  "lastUpdated": "2026-12-13T16:40:07.341317+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-13T16:40:07.243319+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261213-164007-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261213-164007-thumb.jpg",
+      "metrics": {
+        "score": 12.444010734558105,
+        "changed_fraction": 0.06944444444444445,
+        "brightness_delta": 3.0655364990234375,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.02982613706339845,
+            0.31709842836005026,
+            0.0,
+            0.042147995323409675,
+            0.0,
+            0.030464548804501963,
+            0.05786503617186938,
+            0.0,
+            0.9933687002652519
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-13T16:40:04.488876+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261213-164004-full.jpg",
+      "thumb": "./images/tapo-camera-20261213-164004-thumb.jpg",
+      "metrics": {
+        "score": 8.346354484558105,
+        "changed_fraction": 0.026909722222222224,
+        "brightness_delta": 2.368927001953125,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.05077756817500891,
+            0.16750712542073107,
+            0.9469518721520485,
+            0.3821367465501466,
+            0.0,
+            0.05555348824471283,
+            0.0,
+            0.0,
+            0.03393179957039379
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-13T16:00:04.734236+00:00",
       "camera": "tapo",
@@ -17990,77 +18054,6 @@
             0.044955544305977695,
             0.07038168601572284,
             0.09209963096991516
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-13T16:40:04.591027+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "subject",
-      "reason": "subject detected: 1 person; strongest person at 57% confidence",
-      "description": "Tapo C200 saved this frame. I see a small person in the lower center of the frame (57% confidence). I saved this because it matched the person/vehicle/animal watch list, even if the subject is small in the frame. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261113-164004-full.jpg",
-      "thumb": "./images/tapo-camera-20261113-164004-thumb.jpg",
-      "metrics": {
-        "score": 3.7712674140930176,
-        "changed_fraction": 0.0,
-        "brightness_delta": 1.96917724609375,
-        "detections": [
-          {
-            "label": "person",
-            "group": "person",
-            "confidence": 0.5687255263328552,
-            "box": [
-              1062.3,
-              950.2,
-              1088.1,
-              1020.3
-            ],
-            "area_fraction": 0.0008704210377537593,
-            "region": "lower center"
-          }
-        ],
-        "ptz_centering": {
-          "attempted": true,
-          "used_retake": false,
-          "returned": true,
-          "start_status": null,
-          "end_status": null,
-          "moves": [],
-          "initial_offset": 0.41226851851851853,
-          "final_offset": 0.41226851851851853,
-          "error": "CalledProcessError(2, ['/home/ubuntu/.openclaw/workspace/.venvs/backyard-camera/bin/python', '/home/ubuntu/.openclaw/workspace/skills/tapo-c200-local-camera/scripts/tapo_c200.py', '--creds', '/home/ubuntu/.openclaw/credentials/tapo-c200.json', 'move', '--pan', '0.0000', '--tilt', '-0.4000', '--seconds', '0.600'])",
-          "detections": [
-            {
-              "label": "person",
-              "group": "person",
-              "confidence": 0.5687255263328552,
-              "box": [
-                1062.3,
-                950.2,
-                1088.1,
-                1020.3
-              ],
-              "area_fraction": 0.0008704210377537593,
-              "region": "lower center"
-            }
-          ]
-        },
-        "hue_change": {
-          "major": false,
-          "changed_regions": 0,
-          "distances": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.201583730024579,
-            0.018418204024773014,
-            0.05669160424864507,
-            0.06968463101065861
           ]
         }
       }
