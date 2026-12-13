@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-13T17:40:04.055460+00:00",
+  "lastUpdated": "2026-12-13T18:20:04.537630+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-13T18:20:04.446512+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261213-182004-full.jpg",
+      "thumb": "./images/tapo-camera-20261213-182004-thumb.jpg",
+      "metrics": {
+        "score": 17.16927146911621,
+        "changed_fraction": 0.09895833333333333,
+        "brightness_delta": 0.037322998046875,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.06008559506846834,
+            0.11050111250927999,
+            0.0,
+            0.3987445868820291,
+            0.11332900194064142,
+            0.0,
+            0.7868505813335551,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-13T17:40:03.957313+00:00",
       "camera": "tapo",
