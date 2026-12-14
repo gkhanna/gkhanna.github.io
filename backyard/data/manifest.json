@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-14T11:40:05.948559+00:00",
+  "lastUpdated": "2026-12-14T12:40:06.640292+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-14T12:40:06.406626+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261214-124006-full.jpg",
+      "thumb": "./images/tapo-camera-20261214-124006-thumb.jpg",
+      "metrics": {
+        "score": 4.284722328186035,
+        "changed_fraction": 0.0,
+        "brightness_delta": 1.7934036254882812,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.0,
+            0.9999166749179061,
+            0.5241407652609212,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-14T11:40:05.854494+00:00",
       "camera": "tapo",
@@ -18014,70 +18046,6 @@
             0.0,
             0.0,
             0.0,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-14T12:40:06.613184+00:00",
-      "camera": "tapo-c184",
-      "camera_label": "Tapo C184",
-      "type": "sky",
-      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
-      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-c184-camera-20261114-124006-full.jpg",
-      "thumb": "./images/tapo-c184-camera-20261114-124006-thumb.jpg",
-      "metrics": {
-        "score": 5.591145992279053,
-        "changed_fraction": 0.017361111111111112,
-        "brightness_delta": 1.3237838745117188,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 2,
-          "distances": [
-            0.5103411835194331,
-            0.047202546890608876,
-            0.8311471794233685,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      }
-    },
-    {
-      "timestamp": "2026-11-14T12:00:04.484433+00:00",
-      "camera": "tapo",
-      "camera_label": "Tapo C200",
-      "type": "sky",
-      "reason": "major scene hue change: 4 of 9 sky/landscape regions changed color",
-      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
-      "full": "./images/tapo-camera-20261114-120004-full.jpg",
-      "thumb": "./images/tapo-camera-20261114-120004-thumb.jpg",
-      "metrics": {
-        "score": 14.15538215637207,
-        "changed_fraction": 0.11762152777777778,
-        "brightness_delta": -2.3333358764648438,
-        "detections": [],
-        "ptz_centering": null,
-        "hue_change": {
-          "major": true,
-          "changed_regions": 4,
-          "distances": [
-            0.3653165260996357,
-            0.0,
-            0.15539684086862418,
-            0.0,
-            0.9999211112542333,
-            0.0,
-            0.9247525676848397,
-            0.8539372822964232,
             0.0
           ]
         }
