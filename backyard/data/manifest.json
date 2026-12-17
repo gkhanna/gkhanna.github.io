@@ -1,7 +1,39 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-17T14:20:07.142520+00:00",
+  "lastUpdated": "2026-12-17T14:40:07.135467+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-17T14:40:07.048396+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "interesting sky colors: saturation 0.19, warm 47.3%, blue 0.2%",
+      "description": "Tapo C184 saved this frame. I noticed unusually rich color in the upper part of the frame, with saturation around 0.19. There is a warm sunset-like tint across the sky or treetops. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261217-144007-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261217-144007-thumb.jpg",
+      "metrics": {
+        "score": 21.07465362548828,
+        "changed_fraction": 0.1037326388888889,
+        "brightness_delta": -6.12847900390625,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": false,
+          "changed_regions": 0,
+          "distances": [
+            0.14369173010811542,
+            0.02927676669184239,
+            0.06375088583166344,
+            0.0,
+            0.003620772797784512,
+            0.25772725571400973,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-17T14:20:07.037950+00:00",
       "camera": "tapo-c184",
