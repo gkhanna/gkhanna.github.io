@@ -1,7 +1,71 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-17T18:40:05.280486+00:00",
+  "lastUpdated": "2026-12-17T19:20:07.111915+00:00",
   "images": [
+    {
+      "timestamp": "2026-12-17T19:20:07.041028+00:00",
+      "camera": "tapo-c184",
+      "camera_label": "Tapo C184",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C184 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-c184-camera-20261217-192007-full.jpg",
+      "thumb": "./images/tapo-c184-camera-20261217-192007-thumb.jpg",
+      "metrics": {
+        "score": 18.83810806274414,
+        "changed_fraction": 0.1284722222222222,
+        "brightness_delta": 1.8311614990234375,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.0,
+            0.5195391166126736,
+            0.0,
+            0.0,
+            0.0,
+            0.2985108196662809,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-17T19:20:04.168033+00:00",
+      "camera": "tapo",
+      "camera_label": "Tapo C200",
+      "type": "sky",
+      "reason": "major scene hue change: 2 of 9 sky/landscape regions changed color",
+      "description": "Tapo C200 saved this frame. Broad areas of the sky or landscape changed hue compared with the retained color baseline. The frame was saved to record substantial color variations, including gradual seasonal changes. The frame was added to the gallery so you can see exactly what changed.",
+      "full": "./images/tapo-camera-20261217-192004-full.jpg",
+      "thumb": "./images/tapo-camera-20261217-192004-thumb.jpg",
+      "metrics": {
+        "score": 14.297308921813965,
+        "changed_fraction": 0.06727430555555555,
+        "brightness_delta": 0.6731719970703125,
+        "detections": [],
+        "ptz_centering": null,
+        "hue_change": {
+          "major": true,
+          "changed_regions": 2,
+          "distances": [
+            0.5311318741887417,
+            0.21075826384416352,
+            0.0,
+            0.15010967212287118,
+            0.12971637095154914,
+            0.6735763196900959,
+            0.1321965556344243,
+            0.10276631466456491,
+            0.1486676316781744
+          ]
+        }
+      }
+    },
     {
       "timestamp": "2026-12-17T18:40:05.172612+00:00",
       "camera": "tapo",
